@@ -1,0 +1,20 @@
+===== Top-K SNR + Softmax Debug =====
+
+--- View 4 (Index 0) ---
+Top-5% Mean (FG) : 1.821018
+Rest Mean (BG)   : 0.283595
+SNR Score        : 6.421163
+Softmax Weight   : 0.235755
+
+--- View 3 (Index 1) ---
+Top-5% Mean (FG) : 2.482736
+Rest Mean (BG)   : 0.335472
+SNR Score        : 7.400701
+Softmax Weight   : 0.627869
+
+--- View 2 (Index 2) ---
+Top-5% Mean (FG) : 2.231427
+Rest Mean (BG)   : 0.379895
+SNR Score        : 5.873781
+Softmax Weight   : 0.136376
+
